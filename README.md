@@ -24,11 +24,12 @@
 
 | Projet | Ce que c'est |
 |---|---|
-| [**Net-Practice**](https://github.com/Itsuuuuu/Net-Practice) | Configuration de topologies réseau : IP, masques, passerelles, routage |
-| [**Codexion**](https://github.com/Itsuuuuu/Codexion) | C, threads et mutex : synchronisation, prévention des interblocages, ordonnancement |
-| [**RAG_Against_the_machine**](https://github.com/Itsuuuuu/RAG_Against_the_machine) | Système de questions-réponses sur le code de vLLM, avec mesures de performance |
-| [**Call_me_maybe**](https://github.com/Itsuuuuu/Call_me_maybe) | Appels de fonctions structurés par décodage contraint avec un petit modèle de langage |
-| [**Fly-in**](https://github.com/Itsuuuuu/Fly-in) | Routage d'une flotte de drones sur un graphe, en Python |
+| [**Net-Practice**](https://github.com/Itsuuuuu/42_netpractice) | Configuration de topologies réseau : IP, masques, passerelles, routage |
+| [**Codexion**](https://github.com/Itsuuuuu/42_codexion) | C, threads et mutex : synchronisation, prévention des interblocages, ordonnancement |
+| [**RAG_Against_the_machine**](https://github.com/Itsuuuuu/42_rag_against_the_machine) | Système de questions-réponses sur le code de vLLM, avec mesures de performance |
+| [**Call_me_maybe**](https://github.com/Itsuuuuu/42_call_me_maybe) | Appels de fonctions structurés par décodage contraint avec un petit modèle de langage |
+| [**Fly-in**](https://github.com/Itsuuuuu/42_fly_in) | Routage d'une flotte de drones sur un graphe, en Python |
+| [**job-application-assistant**](https://github.com/Itsuuuuu/job-application-assistant) | Projet perso : recherche d'offres (stage, alternance, CDI) et génération des candidatures, en Python |
 
 ---
 
